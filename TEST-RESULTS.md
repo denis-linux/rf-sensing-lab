@@ -1,0 +1,3 @@
+# Verified software baseline — 2026-12-19
+Python 3.13.5. Local execution of exact GitHub blob contents (git hash-object matched evaluate.py 64cdc5b9d8a65a1ce27aa37b78895501683ae34c and test_evaluate.py 3ae1ce908fb3ac6da5ecc256075903793ff53321).
+`python3 -m unittest -v`: 4 tests, OK (counts, empty, invalid, undefined). CLI demo: n=6, tp=2, tn=2, fp=1, fn=1, accuracy=2/3, FPR=1/3, FNR=1/3. CSV smoke test on two synthetic correct labels: accuracy=1, FPR=0, FNR=0. These are synthetic inputs, not RF sensing results. No code change needed for tested scope. No hardware connected or tested. Next gate: controlled laboratory scope and hardware access, or offline authorized dataset analysis. No purchases made.
